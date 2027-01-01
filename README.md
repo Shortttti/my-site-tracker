@@ -1,11 +1,12 @@
-# عداد مواقعي
+# Site Tracker
 
-عداد لايف لزيارات المواقع: حلقة من خطوط رفيعة، كل خط فيها زيارة، والتوتل في وسطها.
+A live visit tracker for all my sites, on one page.
 
-- يتحدث تلقائيًا كل دقيقتين.
-- الخطوط الذهبية هي زيارات اليوم.
-- قراءة الأرقام ما تزيد العداد.
+- Total visits, progress to the next milestone and the recent daily pace.
+- The race: sites ranked by visits, with the gap to the next place. It can be replayed from day one.
+- Today against yesterday, the best day so far and the current streak.
+- Updates every two minutes. Reading the numbers does not add visits.
 
-الموقع: https://shortttti.github.io/my-site-tracker/
+Live: https://shortttti.github.io/my-site-tracker/
 
-لإضافة موقع: سطر جديد في قائمة `SITES` داخل `index.html`.
+To add a site, add a line to `SITES` in `index.html`.
